@@ -45,6 +45,11 @@
     <figcaption>Spring2026 MECH230 Section5</figcaption>
   </figure>
 
+  <figure>
+    <img src="class_photos/Fall2026_MECH420.jpg" alt="Fall2026_MECH420" loading="lazy">
+    <figcaption>Fall2026 MECH420</figcaption>
+  </figure>
+
 
 
 </div>
