@@ -50,6 +50,11 @@
     <figcaption>Fall2026 MECH420</figcaption>
   </figure>
 
+  <figure>
+    <img src="class_photos/Fall2026_MECH230.jpg" alt="Fall2026_MECH230" loading="lazy">
+    <figcaption>Fall2026 MECH230</figcaption>
+  </figure>
+
 
 
 </div>
