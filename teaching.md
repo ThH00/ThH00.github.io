@@ -101,3 +101,7 @@ I am the faculty advisor for:
 - [AI Mission @ AUB](https://sites.aub.edu.lb/aimission/)
 - The AUB team for the [CanSat World Contest 2027](https://peu.unam.mx/cansat2027eng.html)
 - The Engineering Tutoring Center
+
+## Presentation Advice
+
+Preparing a talk? See my [checklist for presentations](presentation-checklist.md).
