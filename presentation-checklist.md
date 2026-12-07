@@ -8,6 +8,7 @@ My advice for students preparing a talk or a slide presentation.
 - Include the slide number on every slide.
 - Don't put text on a slide that you won't read and that the audience won't read. The less text, the better.
 - For a literature review, include figures from the papers you cite. Don't just show a table summarizing the papers' findings.
+- Put references in small text on each slide where you use them, not only on one slide at the end.
 - Lay things out from top to bottom. I don't like the AI style of placing different boxes side by side.
 
 ## Story
