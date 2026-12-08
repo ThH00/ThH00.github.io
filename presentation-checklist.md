@@ -15,6 +15,7 @@ My advice for students preparing a talk or a slide presentation.
 
 - Your presentation should read like a story. Have a roadmap in your mind before you start working on the slides. The roadmap may change as you work on the presentation.
 - Don't expect anyone to remember anything you don't remember yourself.
+- Practice the talk out loud.
 
 ## Clarity
 
@@ -26,3 +27,7 @@ My advice for students preparing a talk or a slide presentation.
 - Create animations and visualizations. Use AI if needed.
 - If possible, bring physical demos and pass them around.
 - Consider bringing sketches to hand out to the audience.
+
+## Thesis proposals and Fall FYP presentations
+
+- For an AUB thesis proposal or a Fall FYP presentation, include a Gantt chart or a division of labor for next semester.
