@@ -18,6 +18,7 @@ My advice for students preparing a talk or a slide presentation.
 - Don't expect anyone to remember anything you don't remember yourself.
 - Practice the talk out loud.
 - Be prepared to answer questions about anything in your presentation.
+- Be prepared to justify any of your decisions.
 
 ## Clarity
 
