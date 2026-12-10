@@ -9,6 +9,7 @@ My advice for students preparing a talk or a slide presentation.
 - Don't put text on a slide that you won't read and that the audience won't read. The less text, the better.
 - For a literature review, include figures from the papers you cite. Don't just show a table summarizing the papers' findings.
 - Put references in small text on each slide where you use them, not only on one slide at the end.
+- For figures, include legends that are clear and visible.
 - Lay things out from top to bottom. I don't like the AI style of placing different boxes side by side.
 
 ## Story
@@ -16,6 +17,7 @@ My advice for students preparing a talk or a slide presentation.
 - Your presentation should read like a story. Have a roadmap in your mind before you start working on the slides. The roadmap may change as you work on the presentation.
 - Don't expect anyone to remember anything you don't remember yourself.
 - Practice the talk out loud.
+- Be prepared to answer questions about anything in your presentation.
 
 ## Clarity
 
